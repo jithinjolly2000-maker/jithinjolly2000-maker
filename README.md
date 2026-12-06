@@ -35,12 +35,13 @@ flowchart LR
 | 🛡️ **Compliance Audit Dashboard** | Exception flagging, exposure views and drill-down | [Live](https://jithinjolly2000-maker.github.io/compliance-audit-dashboard/) · [Code](https://github.com/jithinjolly2000-maker/compliance-audit-dashboard) |
 | 🧩 **Segmentation Logic Explorer** | 50+ rule codes, live rule tester and conflict/overlap checks | [Live](https://jithinjolly2000-maker.github.io/segmentation-logic-explorer/) · [Code](https://github.com/jithinjolly2000-maker/segmentation-logic-explorer) |
 | 🗄️ **SQL Playground** | A real SQLite database in the browser: JOINs, CTEs and window functions all work | [Live](https://jithinjolly2000-maker.github.io/sql-playground/) · [Code](https://github.com/jithinjolly2000-maker/sql-playground) |
+| 🔬 **Research Toolkit** | 34 in-browser research tools: qualitative (coding, kappa, Gioia, saturation, co-occurrence), quantitative (regression with VIF, factor analysis, mediation/moderation, logistic regression, power analysis) and design (survey scales, PRISMA, consent forms, APA 7, PhD timeline) | [Live](https://jithinjolly2000-maker.github.io/toolkit.html) |
 
 <sub>All demos run on synthetic data. Nothing is uploaded; your data stays on your machine.</sub>
 
 ### Toolkit
 
-`SQL` · `PostgreSQL` · `SAS` · `Python` · `Advanced Excel / VBA` · `Power BI` · `Tableau` · `QuickSight` · `Flask` · `FastAPI` · `Node` · `Agentic AI tools`
+`SQL` · `PostgreSQL` · `SPSS` · `Python` · `Advanced Excel / VBA` · `Power BI` · `Tableau` · `QuickSight` · `Flask` · `FastAPI` · `Node` · `Agentic AI tools`
 
 <sub>Python and JavaScript work is AI-assisted.</sub>
 
@@ -52,4 +53,4 @@ flowchart LR
 
 ### Say hi
 
-Happy to talk data, risk and automation. [Download my résumé (public version)](https://jithinjolly2000-maker.github.io/resume/Jithin_J_Resume.pdf) or see everything at **[jithinjolly2000-maker.github.io](https://jithinjolly2000-maker.github.io)**.
+Happy to talk data, risk and automation. See everything at **[jithinjolly2000-maker.github.io](https://jithinjolly2000-maker.github.io)**.
