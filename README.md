@@ -48,8 +48,15 @@ flowchart LR
 ### Recognition
 
 - 🏆 Invent & Simplify Award — Amazon (Director/L8), 2026
-- 🎓 Erasmus+ KA107 scholar: fully funded semester at the University of Padova, Italy (2023)
+- 🏆 Innovative Ops Award — Amazon (Director/L8), 2026
 - 🥇 Best Performer of the Month (May 2026)
+- 🎓 Erasmus+ KA107 scholar: fully funded semester at the University of Padova, Italy (2023)
+
+### Research
+
+- 📄 **The Impact of Youth Migration on Kerala's Remittances**: master's dissertation (graded A+). Survey of 200 young Kerala migrants working abroad; multiple regression and ANOVA in SPSS. Presented at the International Conference on Multidisciplinary Approaches to the SDGs (2024).
+- 📄 **Inertia of Investment towards Cryptocurrency among Youth**: bachelor's research project (graded O, the top grade). Survey of 100 young investors.
+- 🔬 **[Research Toolkit](https://jithinjolly2000-maker.github.io/toolkit.html)**: free, private, in-browser tools for qualitative and quantitative research.
 
 ### Say hi
 
